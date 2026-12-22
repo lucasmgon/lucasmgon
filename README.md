@@ -1,10 +1,10 @@
 <h1 align="center">Olá pessoal! <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="30px"></h1>
 
-👽 Meu nome é Lucas, e sou graduado em Sistemas de Informação e estou cursando o 3º ano de Analise e Desenvolvimento de Sistemas.
+👽 Meu nome é Lucas, e sou graduado como Bacharelado em Sistemas de Informação, tecnólogo em Analise e Desenvolvimento de Sistemas e Pós-graduado nas Especializações de Segurança Cibernética e Redes de Computadores: Projeto e Implementação.
 
-🖥️ Atualmente trabalho na área de Infraestrutura de TI em uma empresa de produção de Celulose e Papel Kraft.
+🖥️ Atualmente trabalho em uma empresa de produção de Celulose e Papel Kraft na área de TI, com foco em Infraestrutura e Segurança da Inormação.
 
-📌 Além da computação, meus principais hobbies envolve assistir filmes, ler, jogar e fazer trilha.
+📌 Além da computação, meus principais hobbies envolve assistir filmes, ler, academia, jiu-jitsu e muay thai.
 
 ---
 
